@@ -1,0 +1,17 @@
+{"level":"info","message":"Connecting to database for seeding...","timestamp":"2026-06-01 12:25:13"}
+{"level":"info","message":"Admin user seeded successfully. Email: admin@taskmanager.com","timestamp":"2026-06-01 12:25:13"}
+{"level":"info","message":"Database connection closed.","timestamp":"2026-06-01 12:25:13"}
+{"level":"info","message":"MongoDB Connected: 127.0.0.1","timestamp":"2026-06-01 12:25:47"}
+{"level":"info","message":"Server is running in development mode on port 5000","timestamp":"2026-06-01 12:25:47"}
+{"level":"info","message":"Swagger Documentation available at: http://localhost:5000/api-docs","timestamp":"2026-06-01 12:25:47"}
+{"level":"info","message":"\u001b[0mGET /api/v1/health \u001b[32m200\u001b[0m 2.737 ms - 15\u001b[0m","timestamp":"2026-06-01 12:29:47"}
+{"level":"info","message":"User logged in successfully: admin@taskmanager.com","timestamp":"2026-06-01 12:29:47"}
+{"level":"info","message":"\u001b[0mPOST /api/v1/auth/login \u001b[32m200\u001b[0m 112.883 ms - 309\u001b[0m","timestamp":"2026-06-01 12:29:47"}
+{"level":"info","message":"\u001b[0mGET /api/v1/auth/users \u001b[32m200\u001b[0m 17.685 ms - 226\u001b[0m","timestamp":"2026-06-01 12:29:47"}
+{"level":"info","message":"Task created successfully: 6a1d2de34e9d1d544e0a9063 by user: admin@taskmanager.com","timestamp":"2026-06-01 12:29:47"}
+{"level":"info","message":"\u001b[0mPOST /api/v1/tasks \u001b[32m201\u001b[0m 15.038 ms - 284\u001b[0m","timestamp":"2026-06-01 12:29:47"}
+{"level":"info","message":"\u001b[0mGET /api/v1/tasks \u001b[32m200\u001b[0m 21.127 ms - 374\u001b[0m","timestamp":"2026-06-01 12:29:47"}
+{"level":"info","message":"Task updated: 6a1d2de34e9d1d544e0a9063 by user: admin@taskmanager.com","timestamp":"2026-06-01 12:29:47"}
+{"level":"info","message":"\u001b[0mPUT /api/v1/tasks/6a1d2de34e9d1d544e0a9063 \u001b[32m200\u001b[0m 19.668 ms - 286\u001b[0m","timestamp":"2026-06-01 12:29:47"}
+{"level":"info","message":"Task deleted: 6a1d2de34e9d1d544e0a9063 by user: admin@taskmanager.com","timestamp":"2026-06-01 12:29:47"}
+{"level":"info","message":"\u001b[0mDELETE /api/v1/tasks/6a1d2de34e9d1d544e0a9063 \u001b[32m200\u001b[0m 11.241 ms - 54\u001b[0m","timestamp":"2026-06-01 12:29:47"}
